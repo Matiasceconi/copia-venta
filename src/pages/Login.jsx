@@ -35,10 +35,10 @@ export default function Login() {
         }} />
         <div className="relative z-10 text-center max-w-sm">
           <div className="flex items-center justify-center w-20 h-20 rounded-2xl bg-zinc-800 border border-zinc-700 mb-8 mx-auto">
-            <Shield size={36} className="text-blue-400" />
+            <Shield size={36} className="text-emerald-300" />
           </div>
           <h1 className="text-4xl font-black text-white tracking-tight mb-3">
-            Performance<span className="text-blue-400">Pitch</span>
+            Performance<span className="text-emerald-300">Pitch</span>
           </h1>
           <p className="text-zinc-400 text-base leading-relaxed">
             Plataforma de gestión de alto rendimiento para fútbol profesional
@@ -63,8 +63,8 @@ export default function Login() {
         <div className="w-full max-w-sm">
           {/* Mobile logo */}
           <div className="flex items-center gap-2 mb-10 lg:hidden">
-            <Shield size={22} className="text-blue-400" />
-            <span className="text-lg font-black text-white">Performance<span className="text-blue-400">Pitch</span></span>
+            <Shield size={22} className="text-emerald-300" />
+            <span className="text-lg font-black text-white">Performance<span className="text-emerald-300">Pitch</span></span>
           </div>
 
           <h2 className="text-2xl font-bold text-white mb-1">Iniciar sesión</h2>
@@ -86,7 +86,7 @@ export default function Login() {
                 placeholder="tu@email.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="h-11 bg-zinc-800 border-zinc-700 text-white placeholder:text-zinc-600 focus:border-blue-500"
+                className="h-11 bg-zinc-800 border-zinc-700 text-white placeholder:text-zinc-600 focus:border-emerald-400"
                 required
               />
             </div>
@@ -94,7 +94,7 @@ export default function Login() {
             <div className="space-y-1.5">
               <div className="flex items-center justify-between">
                 <Label className="text-zinc-300 text-xs font-medium">Contraseña</Label>
-                <Link to="/forgot-password" className="text-xs text-blue-400 hover:text-blue-300 transition-colors">
+                <Link to="/forgot-password" className="text-xs text-emerald-300 hover:text-emerald-200 transition-colors">
                   ¿Olvidaste tu contraseña?
                 </Link>
               </div>
@@ -106,7 +106,7 @@ export default function Login() {
                   placeholder="••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="pl-10 h-11 bg-zinc-800 border-zinc-700 text-white placeholder:text-zinc-600 focus:border-blue-500"
+                  className="pl-10 h-11 bg-zinc-800 border-zinc-700 text-white placeholder:text-zinc-600 focus:border-emerald-400"
                   required
                 />
               </div>
@@ -114,7 +114,7 @@ export default function Login() {
 
             <Button
               type="submit"
-              className="w-full h-11 font-semibold bg-blue-600 hover:bg-blue-500 text-white transition-colors"
+              className="w-full h-11 font-semibold bg-emerald-500 hover:bg-emerald-400 text-white transition-colors"
               disabled={loading}
             >
               {loading ? (
