@@ -4,7 +4,7 @@ import { base44 } from "@/api/base44Client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Lock, Loader2, Shield } from "lucide-react";
+import { ArrowLeft, Lock, Loader2, Shield } from "lucide-react";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -126,8 +126,14 @@ export default function Login() {
           </form>
 
           <p className="mt-8 text-center text-xs text-zinc-600">
-            ¿No tenés cuenta? Contactá al administrador de la plataforma.
+            ¿No tenés cuenta? Contactá al administrador de tu club.
           </p>
+          <Link
+            to="/ingresar"
+            className="mt-5 flex items-center justify-center gap-1.5 text-sm text-zinc-500 transition-colors hover:text-white"
+          >
+            <ArrowLeft size={14} /> Volver a tipos de acceso
+          </Link>
         </div>
       </div>
     </div>
