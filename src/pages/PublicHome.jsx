@@ -7,7 +7,6 @@ import {
   CalendarDays,
   Check,
   ChevronRight,
-  ClipboardList,
   Dumbbell,
   HeartPulse,
   Layers3,
@@ -17,7 +16,6 @@ import {
   Sparkles,
   Target,
   TrendingUp,
-  Users,
   X,
   Zap,
 } from "lucide-react";
